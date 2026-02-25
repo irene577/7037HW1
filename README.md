@@ -9,6 +9,169 @@ Focus: historical properties, optimal allocation changes, capital market assumpt
 - `7037HW1.ipynb`             – code include：Q2-Q3(benchmark section)
 - `data`                  – all data
 
+## Data type
+<small>
+  <pre>
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2/SPMO data.csv
+file name: SPMO data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2
+colunm name data type
+       DATE    object
+       OPEN    object
+       HIGH    object
+        LOW    object
+      CLOSE    object
+     VOLUME    object
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2/FF3_RF.csv
+file name: FF3_RF.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2
+                                          colunm name data type
+This file was created using the 202512 CRSP database.    object
+                                           Unnamed: 1    object
+                                           Unnamed: 2    object
+                                           Unnamed: 3    object
+                                           Unnamed: 4    object
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2/F-F_Momentum_Factor.csv
+file name: F-F_Momentum_Factor.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2
+                                              colunm name data type
+This file was created using the 202512 CRSP database.  It    object
+                                               Unnamed: 1    object
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2/10_Portfolios_Prior_12_2.csv
+file name: 10_Portfolios_Prior_12_2.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2
+                                          colunm name data type
+This file was created using the 202512 CRSP database.    object
+                                           Unnamed: 1    object
+                                           Unnamed: 2    object
+                                           Unnamed: 3    object
+                                           Unnamed: 4    object
+                                           Unnamed: 5    object
+                                           Unnamed: 6    object
+                                           Unnamed: 7    object
+                                           Unnamed: 8    object
+                                           Unnamed: 9    object
+                                          Unnamed: 10    object
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2/F-F_Research_Data_5_Factors_2x3.csv
+file name: F-F_Research_Data_5_Factors_2x3.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2
+                                          colunm name data type
+This file was created using the 202512 CRSP database.    object
+                                           Unnamed: 1    object
+                                           Unnamed: 2    object
+                                           Unnamed: 3    object
+                                           Unnamed: 4    object
+                                           Unnamed: 5    object
+                                           Unnamed: 6    object
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2/MTUM data.csv
+file name: MTUM data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2
+colunm name data type
+       DATE    object
+       OPEN    object
+       HIGH    object
+        LOW    object
+      CLOSE    object
+     VOLUME    object
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2/XMMO data.csv
+file name: XMMO data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2
+colunm name data type
+       DATE    object
+       OPEN    object
+       HIGH    object
+        LOW    object
+      CLOSE    object
+     VOLUME    object
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2/6_Portfolios_ME_Prior_12_2.csv
+file name: 6_Portfolios_ME_Prior_12_2.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q2
+                                             colunm name data type
+This file was created by using the 202512 CRSP database.    object
+                                              Unnamed: 1    object
+                                              Unnamed: 2    object
+                                              Unnamed: 3    object
+                                              Unnamed: 4    object
+                                              Unnamed: 5    object
+                                              Unnamed: 6    object
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3/CS data.csv
+file name: CS data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3
+colunm name data type
+       date    object
+         CS   float64
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3/HFGM_cleaned.csv
+file name: HFGM_cleaned.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3
+colunm name data type
+       date     int64
+      price   float64
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3/BH data.csv
+file name: BH data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3
+colunm name data type
+       date    object
+         BH   float64
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3/BHI data.csv
+file name: BHI data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3
+colunm name data type
+       date    object
+        BHI   float64
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3/OSI data.csv
+file name: OSI data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3
+colunm name data type
+       date    object
+        OSI   float64
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3/VTI data.csv
+file name: VTI data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3
+colunm name data type
+       date    object
+        VTI   float64
+============================================================
+File Information
+file path: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3/EMI data.csv
+file name: EMI data.csv
+contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3
+colunm name data type
+       date    object
+        EMI   float64
+  </pre>
+</small>
+
+
+
+
 ## key question range
 
 ### Asset Allocation
