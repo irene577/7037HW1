@@ -5,9 +5,11 @@ Focus: historical properties, optimal allocation changes, capital market assumpt
 
 ## Principal File
 
-- `writeup.docx`        – result and explanation
-- `7037HW1.ipynb`             – code include：Q2-Q3(benchmark section)
-- `data`                  – all data
+- `writeup.pdf`        – result and explanation
+- `7037HW1.ipynb`       – code include：Q2-Q3(benchmark section)
+- `HW1_q1.py`           – code include: Q1
+- `HW1_q3_45.py`        – code include: Q3(factor model)
+- `data`                – all data
 
 ## Data type
 <small>
