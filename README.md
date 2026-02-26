@@ -168,6 +168,54 @@ contents: /Users/djmkristem/Desktop/7037/HW1/最终file/data/Q3
 colunm name data type
        date    object
         EMI   float64
+============================================================
+File Information
+file name: CS_Global_Macro_Index_at_2x_Vol_Net_of_95bps_2025.09.xlsx
+folder: C:\Users\Song Yuhan\Desktop\7037
+                       column name      data type
+                        Unnamed: 0 datetime64[ns]
+                        Unnamed: 1        float64
+CS Global Macro HF Index at 2x Vol         object
+============================================================
+File Information
+file name: mpf_category_annual_returns.csv
+folder: C:\Users\Song Yuhan\PycharmProjects\M7037
+auto-detected encoding: ascii
+              column name data type
+                  hk_year     int64
+  hk_AggressiveAllocation   float64
+       hk_AsiaFixedIncome   float64
+       hk_AsiaMoneyMarket   float64
+    hk_Asiaex-JapanEquity   float64
+    hk_CautiousAllocation   float64
+  hk_EuropeEquityLargeCap   float64
+  hk_GlobalEquityLargeCap   float64
+     hk_GlobalFixedIncome   float64
+    hk_GreaterChinaEquity   float64
+           hk_JapanEquity   float64
+           hk_KoreaEquity   float64
+    hk_ModerateAllocation   float64
+ hk_USEquityLargeCapBlend   float64
+ cal_AggressiveAllocation   float64
+      cal_AsiaFixedIncome   float64
+      cal_AsiaMoneyMarket   float64
+   cal_Asiaex-JapanEquity   float64
+   cal_CautiousAllocation   float64
+ cal_EuropeEquityLargeCap   float64
+ cal_GlobalEquityLargeCap   float64
+    cal_GlobalFixedIncome   float64
+   cal_GreaterChinaEquity   float64
+          cal_JapanEquity   float64
+          cal_KoreaEquity   float64
+   cal_ModerateAllocation   float64
+cal_USEquityLargeCapBlend   float64
+============================================================
+File Information
+file name: Momentum Indices Monthly.xlsx
+folder: C:\Users\Song Yuhan\PycharmProjects\M7037
+column name data type
+ Unnamed: 0    object
+
   </pre>
 </small>
 
